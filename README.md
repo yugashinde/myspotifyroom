@@ -1,37 +1,24 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+next.js app that uses spotify api
 
-## Getting Started
+gets top artists and creates a digital room
+create a widget that is visible on laptop with the song currently playing
+room customization
+day/night mode
+wall colors customizations
+Setup and login
+Create the app in Spotify's developer dashboard and set the redirect URI Scaffold NestJS and add secrets to .env Build /login and /callback routes, with token refresh
 
-First, run the development server:
+Database login data saves top artist data to output trinkets
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Spotify endpoints
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Fetch top artists Fetch the currently playing song Handle nothing playing, expired tokens and rate limits
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Room
+Design one 2D background with fixed spots Place artist images in those spots Save one theme or layout choice
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Now-playing view
+Show cover art, song and artist Size it for a small browser window
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# myspotifyroom
+Testing and buffer
+Test login, logout and token expiry Check that .env and the database file are in .gitignore Fix bugs and write a short README
